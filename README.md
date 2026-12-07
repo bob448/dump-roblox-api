@@ -1,3 +1,5 @@
+# This project is being deprecated. A new version will be made.
+
 # Dump-Roblox-Api
 
 Dumps all roblox classes and enums into either a luau table or Rust structs and values.
